@@ -1,7 +1,6 @@
 Welcome to the AMCS_EV1_PB wiki!
 
-[3:26] ALEISA MONTSERRATH CAVAZOS SANCHEZ
-Se deben de hacer al rededor de 3 tickets con la siguiente información
+Para este proyecto se deben de hacer al rededor de 3 tickets con la siguiente información
 
 Nombre del restaurante (en este caso, Nieves “Copo de nieve”)
 
